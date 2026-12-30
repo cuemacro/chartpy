@@ -189,7 +189,7 @@ class SketchComponents(object):
 
     def uploadbox(self, caption=None, id=None, prefix_id='', className=None,
                   width=None):
-        """Creates an HTML button
+        """Creates a file upload area
 
         Parameters
         ----------
@@ -205,8 +205,8 @@ class SketchComponents(object):
         className: str (default: None)
             CSS class to use for formatting
 
-        upload : bool
-            Is this an upload button?
+        width : int (default: None)
+            Width of the container in pixels. If None, use the default upload box width.
 
         Returns
         -------
